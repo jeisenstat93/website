@@ -1,0 +1,21 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About this site",
+      "description": "Some additional details about the website",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-12-22T14:34:01-05:00"
+    },
+    {
+      "path": "index.html",
+      "title": "The Engaged Librarian",
+      "description": "Welcome to the website. I hope you enjoy it!\n",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-12-22T14:34:01-05:00"
+    }
+  ],
+  "collections": []
+}
