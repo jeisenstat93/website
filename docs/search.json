@@ -6,7 +6,21 @@
       "description": "Some additional details about the website",
       "author": [],
       "contents": "\n\n\n\n",
-      "last_modified": "2026-12-22T14:45:40-05:00"
+      "last_modified": "2026-12-22T15:01:01-05:00"
+    },
+    {
+      "path": "blog.html",
+      "title": "Blog",
+      "description": "A new article created using the Distill format.\n",
+      "author": [
+        {
+          "name": "Nora Jones",
+          "url": "https://example.com/norajones"
+        }
+      ],
+      "date": "`r Sys.Date()`",
+      "contents": "\nDistill is a publication format for scientific and technical writing, native to the web.\nLearn more about using Distill for R Markdown at https://rstudio.github.io/distill.\n\n\n\n",
+      "last_modified": "2026-12-22T15:01:01-05:00"
     },
     {
       "path": "index.html",
@@ -14,7 +28,7 @@
       "description": "Welcome to the website. I hope you enjoy it!\n",
       "author": [],
       "contents": "\n\n\n\n",
-      "last_modified": "2026-12-22T14:45:40-05:00"
+      "last_modified": "2026-12-22T15:01:01-05:00"
     }
   ],
   "collections": []
